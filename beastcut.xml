@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say language="el-GR" voice="man">
+    Γεια σου! BeastCut Barbershop.
+    Πες ραντεβού ή πληροφορίες.
+  </Say>
+
+  <Gather input="speech" language="el-GR" timeout="5">
+    <Say language="el-GR" voice="man">
+      Σε ακούω.
+    </Say>
+  </Gather>
+
+  <Say language="el-GR" voice="man">
+    Είμαστε ανοιχτά καθημερινά από τις δέκα το πρωί μέχρι τις εννιά το βράδυ.
+    Το κούρεμα είναι δώδεκα ευρώ και κούρεμα με μούσι δεκαέξι.
+    Σε περιμένουμε!
+  </Say>
+</Response>
